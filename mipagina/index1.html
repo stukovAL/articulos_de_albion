@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="indice">
+        <nav class="navegacion">
+            <a href="index.html" class="navegacion">Construcciones</a>
+            <a href="index1.html" class="navegacion">Crafteo</a>
+            <a href="index2.html" class="navegacion">Diccionario</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="contenido1">
+            <div class="panel">
+                <div class="inventario">
+                    <div class="indice-inventario">
+                        <h3>Objeto</h3>
+                        <div class="ranuras-inventario">
+                            <div class="ranura-inventario" id="ranura-armadura"></div>
+                        </div>
+                    </div>
+                    <div class="descripcion-articulo">
+                        <h4>construccion</h4>
+                        <p id="descripcion-articulo">Selecciona un artículo para ver su construccion aquí.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="lista-articulos">
+            <h2>DAGAS</h2>
+            <div class="cuadricula-articulos">
+                <button class="tarjeta-articulo" id="articulo-dagas-dobles" onclick="seleccionarArticulo('articulo-dagas-dobles')">
+                    <img src="dagasdobles.png" alt="">
+                    <p class="titulo-articulo">Dagas Dobles</p>
+                </button>
+                <button class="tarjeta-articulo" id="articulo-consedemuertes" onclick="seleccionarArticulo('articulo-consedemuertes')">
+                    <img src="concedemuertes.png" alt="">
+                    <p class="titulo-articulo">Consedemuertes</p>
+                </button>
+                <button class="tarjeta-articulo" id="articulo-colmillo-infernal" onclick="seleccionarArticulo('articulo-colmillo-infernal')">
+                    <img src="colmillo.png" alt="">
+                    <p class="titulo-articulo">Colmillo Infernal</p>
+                </button>
+                <button class="tarjeta-articulo" id="articulo-daga" onclick="seleccionarArticulo('articulo-daga')">
+                    <img src="daga.png" alt="">
+                    <p class="titulo-articulo">Daga</p>
+                </button>
+            </div>
+
+            <h2>HACHAS</h2>
+            <div class="cuadricula-articulos">
+                <button class="tarjeta-articulo" id="articulo-patas-oso" onclick="seleccionarArticulo('articulo-patas-oso')">
+                    <img src="patas.png" alt="">
+                    <p class="titulo-articulo">Patas de oso</p>
+                </button>
+                <button class="tarjeta-articulo" id="articulo-hacha" onclick="seleccionarArticulo('articulo-hacha')">
+                    <img src="hacha.png" alt="">
+                    <p class="titulo-articulo">Hacha</p>
+                </button>
+                <button class="tarjeta-articulo" id="articulo-alabarda" onclick="seleccionarArticulo('articulo-alabarda')">
+                    <img src="alabarda.png" alt="">
+                    <p class="titulo-articulo">Alabarda</p>
+                </button>
+                <button class="tarjeta-articulo" id="articulo-guadana" onclick="seleccionarArticulo('articulo-guadana')">
+                    <img src="guadaña.png" alt="">
+                    <p class="titulo-articulo">Guadaña del infierno</p>
+                </button>
+            </div>
+
+            <h2>MANO SECUNDARIA</h2>
+            <div class="cuadricula-articulos">
+                <button class="tarjeta-articulo" id="articulo-escudo" onclick="seleccionarArticulo('articulo-escudo')">
+                    <img src="escudo.png" alt="">
+                    <p class="titulo-articulo">Escudo</p>
+                </button>
+                <button class="tarjeta-articulo" id="articulo-muisark" onclick="seleccionarArticulo('articulo-muisark')">
+                    <img src="muisak.png" alt="">
+                    <p class="titulo-articulo">Muisark</p>
+                </button>
+                <button class="tarjeta-articulo" id="articulo-antorcha" onclick="seleccionarArticulo('articulo-antorcha')">
+                    <img src="antorcha.png" alt="">
+                    <p class="titulo-articulo">Antorcha</p>
+                </button>
+                <button class="tarjeta-articulo" id="articulo-libro" onclick="seleccionarArticulo('articulo-libro')">
+                    <img src="libro.png" alt="">
+                    <p class="titulo-articulo">Libro</p>
+                </button>
+            </div>
+        </div>
+    </main>
+    <script src="craft.js"></script>
+</body>
+</html>

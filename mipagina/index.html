@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="indice">
+        <nav class="navegacion">
+            <a href="index.html" class="navegacion">Construcciones</a>
+            <a href="index1.html" class="navegacion">Crafteo</a>
+            <a href="index2.html" class="navegacion">Diccionario</a>
+        </nav>
+    </header>
+    <main class="contenedor">
+        <section id="construcciones">
+            <h2>Crea tu Construcción</h2>
+
+            <div class="contenido1">
+                <div class="panel">
+                    <div class="inventario">
+                        <div class="indice-inventario">
+                            <h3>Inventario</h3>
+                            <div class="ranuras-inventario">
+                                <div class="ranura-inventario" id="ranura-bolsa" data-tipo-articulo="bolsa" onclick="mostrarDetalles('bolsa')"></div>
+                                <div class="ranura-inventario" id="ranura-casco" data-tipo-articulo="casco" onclick="mostrarDetalles('casco')"></div>
+                                <div class="ranura-inventario" id="ranura-capa" data-tipo-articulo="capa" onclick="mostrarDetalles('capa')"></div>
+                                <div class="ranura-inventario" id="ranura-arma" data-tipo-articulo="arma" onclick="mostrarDetalles('arma')"></div>
+                                <div class="ranura-inventario" id="ranura-armadura" data-tipo-articulo="armadura" onclick="mostrarDetalles('armadura')"></div>
+                                <div class="ranura-inventario" id="ranura-mano-secundaria" data-tipo-articulo="mano-secundaria" onclick="mostrarDetalles('mano-secundaria')"></div>
+                                <div class="ranura-inventario" id="ranura-pocion" data-tipo-articulo="pocion" onclick="mostrarDetalles('pocion')"></div>
+                                <div class="ranura-inventario" id="ranura-botas" data-tipo-articulo="botas" onclick="mostrarDetalles('botas')"></div>
+                                <div class="ranura-inventario" id="ranura-comida" data-tipo-articulo="comida" onclick="mostrarDetalles('comida')"></div>
+                            </div>
+                        </div>
+                    </div>        
+                    <div class="totales-set">
+                        <h3>Totales</h3>
+                        <p>Costo Total: <span id="costo-total">0</span></p>
+                        <p>Poder Total: <span id="poder-total">0</span></p>
+                        <p id="mensaje-poder"></p>
+                    </div>
+                </div>
+                <div id="detallearticulo">
+                    <h3>Detalles del Artículo</h3>
+                    <p>Haz clic en un artículo del inventario para ver sus detalles aquí.</p>
+                </div>
+            </div>
+            <div class="lista-articulos">
+                <h2>Piromantes</h2>
+                <div class="cuadricula-articulos">
+                    <button class="tarjeta-articulo" id="arma-piromante-1" data-id-articulo="arma-piromante-1" onclick="seleccionarArticulo('arma-piromante-1')">
+                        <img src="T6_MAIN_FIRESTAFF@0.png" alt="Bastón de Fuego">
+                        <p class="titulo-articulo">Bastón de Fuego</p>
+                        <p class="costo-articulo">Costo: 120,000</p>
+                        <p class="poder-articulo">Poder: 1050</p>
+                    </button>
+                    <button class="tarjeta-articulo" id="arma-piromante-2" data-id-articulo="arma-piromante-2" onclick="seleccionarArticulo('arma-piromante-2')">
+                        <img src="T6_2H_FIRESTAFF@0.png" alt="Gran Bastón de Fuego">
+                        <p class="titulo-articulo">Gran Bastón de Fuego</p>
+                        <p class="costo-articulo">Costo: 210,000</p>
+                        <p class="poder-articulo">Poder: 1280</p>
+                    </button>
+                </div>
+                <h2>Arcano</h2>
+                <div class="cuadricula-articulos">
+                    <button class="tarjeta-articulo" id="arma-arcana-1" data-id-articulo="arma-arcana-1" onclick="seleccionarArticulo('arma-arcana-1')">
+                        <img src="T6_MAIN_ARCANESTAFF@0.png" alt="Bastón Arcano">
+                        <p class="titulo-articulo">Bastón Arcano</p>
+                        <p class="costo-articulo">Costo: 150,000</p>
+                        <p class="poder-articulo">Poder: 1100</p>
+                    </button>
+                    <button class="tarjeta-articulo" id="arma-arcana-2" data-id-articulo="arma-arcana-2" onclick="seleccionarArticulo('arma-arcana-2')">
+                        <img src="locusmalevolente.png" alt="Locus Malevolente">
+                        <p class="titulo-articulo">Locus Malevolente</p>
+                        <p class="costo-articulo">Costo: 250,000</p>
+                        <p class="poder-articulo">Poder: 1350</p>
+                    </button>
+                </div>
+                <h2>Armaduras de Mago</h2>
+                <div class="cuadricula-articulos">
+                    <button class="tarjeta-articulo" id="armadura-mago-1" data-id-articulo="armadura-mago-1" onclick="seleccionarArticulo('armadura-mago-1')">
+                        <img src="T6_ARMOR_CLOTH_SET3.png" alt="Túnica de Mago">
+                        <p class="titulo-articulo">Túnica de Mago</p>
+                        <p class="costo-articulo">Costo: 55,000</p>
+                        <p class="poder-articulo">Poder: 750</p>
+                    </button>
+                    <button class="tarjeta-articulo" id="armadura-mago-2" data-id-articulo="armadura-mago-2" onclick="seleccionarArticulo('armadura-mago-2')">
+                        <img src="capuchademago.png" alt="Capucha de Mago">
+                        <p class="titulo-articulo">Capucha de Mago</p>
+                        <p class="costo-articulo">Costo: 45,000</p>
+                        <p class="poder-articulo">Poder: 650</p>
+                    </button>
+                </div>
+                <h2>Armaduras de Cazador</h2>
+                <div class="cuadricula-articulos">
+                    <button class="tarjeta-articulo" id="armadura-cazador-1" data-id-articulo="armadura-cazador-1" onclick="seleccionarArticulo('armadura-cazador-1')">
+                        <img src="chaquetadecazador.png" alt="Chaqueta de Cazador">
+                        <p class="titulo-articulo">Chaqueta de Cazador</p>
+                        <p class="costo-articulo">Costo: 45,000</p>
+                        <p class="poder-articulo">Poder: 600</p>
+                    </button>
+                    <button class="tarjeta-articulo" id="armadura-cazador-2" data-id-articulo="armadura-cazador-2" onclick="seleccionarArticulo('armadura-cazador-2')">
+                        <img src="T6_SHOES_LEATHER_SET2.png" alt="Botas de Cazador">
+                        <p class="titulo-articulo">Botas de Cazador</p>
+                        <p class="costo-articulo">Costo: 25,000</p>
+                        <p class="poder-articulo">Poder: 450</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="builds.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Document</title>
+  <link rel="stylesheet" href="estilos2.css" />
+</head>
+<body>
+   <header class="indice">
+        <nav class="navegacion">
+            <a href="index.html" class="navegacion">Construcciones</a>
+            <a href="index1.html" class="navegacion">Crafteo</a>
+            <a href="index2.html" class="navegacion">Diccionario</a>
+        </nav>
+    </header>
+  <div class="indice">
+    <h1>Diccionario de Albion</h1>
+  </div>
+
+  <div class="contenedor">
+
+    <div id="contenedor-bloques">
+      <div id="lista">
+        <div onclick="mostrarDescripcion('gank')">gank</div>
+        <div onclick="mostrarDescripcion('zerg')">zerg</div>
+        <div onclick="mostrarDescripcion('blob')">blob</div>
+        <div onclick="mostrarDescripcion('fama')">fama</div>
+        <div onclick="mostrarDescripcion('cds')">cds</div>
+        <div onclick="mostrarDescripcion('bzb')">bzb</div>
+        <div onclick="mostrarDescripcion('foco')">foco</div>
+        <div onclick="mostrarDescripcion('mercante')">mercante</div>
+        <div onclick="mostrarDescripcion('recolector')">recolector</div>
+        <div onclick="mostrarDescripcion('avalonianos')">avalonianos</div>
+        <div onclick="mostrarDescripcion('faccion')">faccion</div>
+      </div>
+
+      <div id="detalle">
+        <h2 id="titulo"></h2>
+        <img id="imagen" alt="" />
+        <p id="descripcion"></p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
